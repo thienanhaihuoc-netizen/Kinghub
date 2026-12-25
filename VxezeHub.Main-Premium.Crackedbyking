@@ -194,7 +194,7 @@ if isfolder("Vxeze_Hub_Premium/AOT_Revolution") then
 	spilled.lib = loadstring(game:HttpGet("https://github.com/dawid-scripts/Fluent/releases/latest/download/main.lua"))()
 	spilled.v14 = spilled.lib:CreateWindow({
 		Title = "Vxeze Hub [ Premium ]",
-		SubTitle = "Attack on Titan Revolution",
+		SubTitle = "Cracked by king",
 		TabWidth = 160,
 		Size = UDim2.fromOffset(500, 350),
 		Acrylic = false,
